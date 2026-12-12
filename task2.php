@@ -30,7 +30,7 @@ if(!in_array("yellow",$colors)){
 
 }
 else{
-    echo "found .<br>" ;
+    echo "found .<br><br>" ;
 };
 
 // question 9
